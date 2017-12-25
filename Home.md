@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
 ***
-The Javascript object [_**arguments**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Functions/arguments) works function-scope oriented. Here follows an example:
+The Javascript object [_**arguments**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Functions/arguments) should work [**function-scoped**](https://github.com/Incrementis/Javascript-variable-hoisting-/wiki) oriented. Here follows an example:
 
 ```javascript
 function g()
@@ -23,7 +23,7 @@ function g()
 //Outputs: undefined
 g(1,2,3,4,5);
 ```
-By analysing the listing above, it should be said that _**arguments**_ in the nested function _**f**_ works only for this function. This is the reason why _**g(1,2,3,4,5)**_ outputs _**undefined**_ . To output the arguments _**(1,2,3,4,5)**_ with the object _**arguments**_ the code could look like as follows:
+By analysing the listing above, it should be said that _**arguments**_ in the nested function _**f**_ works only for this function. This should be the reason why _**g(1,2,3,4,5)**_ outputs _**undefined**_ . To output the arguments _**(1,2,3,4,5)**_ with the object _**arguments**_ the code could look like as follows:
 
 ```javascript
 function g()
@@ -51,7 +51,7 @@ function g()
 g(1,2,3,4,5);
 ```
 
-It is possible to give the arguments of _**g**_ to the function _**f**_ by saving  _**g**_'s object _**arguments**_ to a variable as the following example should show:
+:closed_book: It should be possible to give the arguments of _**g**_ to the function _**f**_ by saving  _**g**_'s object _**arguments**_ to a variable as the following example should show:
 
 ```javascript
 function g()
@@ -72,7 +72,7 @@ function g()
 //Outputs: 1,2,3,4 and 5
 g(1,2,3,4,5);
 ```
-The last listing should work, because Javascript should be [**function-scoped**](https://github.com/Incrementis/Javascript-variable-hoisting-/wiki).
+Again, the last listing should work, because Javascript should be [**function-scoped**](https://github.com/Incrementis/Javascript-variable-hoisting-/wiki).
 
 ## Content
 The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
