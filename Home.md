@@ -74,5 +74,12 @@ g(1,2,3,4,5);
 ```
 The last listing should work, because Javascript should be [**function-scoped**](https://github.com/Incrementis/Javascript-variable-hoisting-/wiki).
 
- 
-STILL IN WORK!!!
+## Content
+The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-save-arguments-into-a-variable-/blob/master/wiki_images/Figure1.gif)
+
+* 🅱️ utton "_<<_" should change to the previous image
+* 🅱️ utton "_>>_" should change to the next image
+
+Note that all files(folder "wiki_images" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
