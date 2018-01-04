@@ -2,7 +2,11 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-modifying-arguments-object-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-binding-/wiki)
 ***
+
 The Javascript object [_**arguments**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Functions/arguments) should work [**function-scoped**](https://github.com/Incrementis/Javascript-variable-hoisting-/wiki) oriented. Here follows an example:
 
 ```javascript
